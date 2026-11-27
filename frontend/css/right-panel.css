@@ -1,0 +1,39 @@
+/* 右侧统计区：位置和尺寸已在 main.css 中定义 */
+#right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    background-color: #3b3e47;
+}
+
+/* 两个统计面板平均分配高度 */
+.stat-panel {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    padding: 8px;
+    border: 2px solid #888c94;
+    border-radius: 5px;
+}
+
+/* 统计标题 */
+.stat-title {
+    margin: 0 0 8px;
+    padding: 8px 0;
+    color: #a4cdff;
+    font-size: 18px;
+    font-weight: normal;
+    text-align: center;
+    border-bottom: 1px solid #888c94;
+}
+
+/* 以后放置统计图的区域 */
+.StatTab {
+    flex: 1;
+    min-height: 0;
+    background-color: #eae be0; /* 下一行是正确颜色 */
+    background-color: #eaebe0;
+    border-radius: 5px;
+}

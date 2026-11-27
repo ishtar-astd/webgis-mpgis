@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="studio.ilocation.edu.mpgisserver.dao.SzryDao">
+    <select id="querybyagerange" resultType="long">
+        SELECT count(*)
+        FROM (
+        SELECT CASE
+        WHEN trim(szsj_miss_age::text) ~ '^[0-9]+([.]0+)?$'
+        THEN trim(szsj_miss_age::text)::numeric
+        END AS age
+        FROM public.szry
+        ) AS ages
+        WHERE age >= #{minAge}
+        <if test="maxAge != null">
+            AND age &lt; #{maxAge}
+        </if>
+    </select>
+
+    <select id="querybygender" resultType="long">
+        SELECT count(*)
+        FROM public.szry
+        WHERE szry_gender = #{gender}
+    </select>
+</mapper>

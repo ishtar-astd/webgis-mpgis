@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+*.iml
+target/
+node_modules/
+*.log
+.env
+.env.*
+frontend/js/config.js
+szry.json
+*.dump
+*.backup

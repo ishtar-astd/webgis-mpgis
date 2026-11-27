@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1">
+    <title>失踪人员信息管理及空间可视化系统</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/right-panel.css">
+    <link rel="stylesheet" href="css/searchbox.css">
+    <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/light/main.css">
+
+
+</head>
+<body>
+    <div id="main">
+        <div id="map"></div>
+        <div id="right-panel">
+            <section class="stat-panel">
+                <h2 class="stat-title">性别统计</h2>
+                <div id="StatTab-t1" class="StatTab"></div>
+            </section>
+
+            <section class="stat-panel">
+                <h2 class="stat-title">年龄统计</h2>
+                <div id="StatTab-b1" class="StatTab"></div>
+            </section>
+        </div>
+        <form id="search-box" role="search">
+            <input id="sole-input" type="search" maxlength="80"
+                   placeholder="请输入完整姓名" aria-label="姓名">
+            <button id="searchGo" type="submit" class="search-button">查询</button>
+        </form>
+
+        <section id="result-content" aria-label="姓名查询结果">
+            <p id="search-status" role="status"></p>
+            <div id="search-table"></div>
+            <button id="clear-search" type="button">清除</button>
+        </section>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <script src="https://js.arcgis.com/4.34/"></script>
+    <script src="js/stat.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/config.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
